@@ -3,13 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Veggie - DISTRITO 4</title>
+    
+    <!-- Primary Meta Tags -->
+    <title>La Veggie - Hamburguesa Vegana Premium | DISTRITO 4</title>
+    <meta name="title" content="La Veggie - Hamburguesa Vegana Premium | DISTRITO 4">
+    <meta name="description" content="La Veggie: Hamburguesa vegana premium con pulled pork vegano, queso gouda fundido, cebolla morada, lechuga, tomate y salsa lumo. La favorita de todos en DISTRITO 4.">
+    <meta name="keywords" content="hamburguesa vegana Málaga, La Veggie, hamburguesa vegetal premium, comida vegana DISTRITO 4">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.distrito4burger.com/burger-veggie.html">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="https://www.distrito4burger.com/burger-veggie.html">
+    <meta property="og:title" content="La Veggie - Hamburguesa Vegana Premium">
+    <meta property="og:description" content="Hamburguesa vegana premium con pulled pork vegano, queso gouda fundido y salsa lumo. La favorita de todos.">
+    <meta property="og:image" content="https://www.distrito4burger.com/imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.distrito4burger.com/burger-veggie.html">
+    <meta property="twitter:title" content="La Veggie - Hamburguesa Vegana Premium">
+    <meta property="twitter:description" content="Hamburguesa vegana premium con pulled pork vegano y queso gouda fundido.">
+    <meta property="twitter:image" content="https://www.distrito4burger.com/imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MenuItem",
+      "name": "La Veggie",
+      "description": "Pulled pork vegano, queso gouda fundido, cebolla morada, lechuga, tomate, salsa lumo",
+      "image": "https://www.distrito4burger.com/imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png",
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "EUR"
+      },
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "Aproximadamente 650 kcal"
+      }
+    }
+    </script>
+    
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
         <nav class="header-nav">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menú móvil">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
             <div class="nav-left">
                 <a href="menu.html" class="nav-link">MENÚ</a>
                 <a href="about.html" class="nav-link">SOBRE NOSOTROS</a>
@@ -17,13 +64,20 @@
             </div>
             <div class="nav-center">
                 <a href="index.html" class="logo-link">
-                    <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="Logo" class="nav-logo">
+                    <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="DISTRITO 4 - Logo Hamburguesería Premium Málaga" class="nav-logo">
                 </a>
             </div>
             <div class="nav-right">
                 <button class="order-btn-header">PEDIR AHORA</button>
             </div>
         </nav>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="menu.html" class="nav-link">MENÚ</a>
+            <a href="about.html" class="nav-link">SOBRE NOSOTROS</a>
+            <a href="contact.html" class="nav-link">CONTACTO</a>
+            <button class="order-btn-header">PEDIR AHORA</button>
+        </div>
     </header>
 
     <!-- Burger Detail Section -->
@@ -34,7 +88,7 @@
             <div class="burger-detail-content">
                 <div class="burger-detail-image">
                     <div class="dashed-circle">
-                        <img src="imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png" alt="La Veggie" class="burger-detail-img">
+                        <img src="imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png" alt="La Veggie - Hamburguesa vegana premium con pulled pork vegano, queso gouda fundido, cebolla morada, lechuga, tomate y salsa lumo" class="burger-detail-img">
                     </div>
                 </div>
                 
@@ -76,7 +130,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <a href="index.html" class="logo-link">
-                        <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="Logo" class="footer-logo">
+                        <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="DISTRITO 4 - Logo Hamburguesería Premium Málaga" class="footer-logo">
                     </a>
                 </div>
                 

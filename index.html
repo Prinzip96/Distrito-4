@@ -3,13 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hamburguesería - Enjoy Hamburguesas, Enjoy Life</title>
+    
+    <!-- Primary Meta Tags -->
+    <title>DISTRITO 4 - Hamburguesería Premium en Málaga | Carne Dry Aged | Pedidos Online</title>
+    <meta name="title" content="DISTRITO 4 - Hamburguesería Premium en Málaga | Carne Dry Aged | Pedidos Online">
+    <meta name="description" content="DISTRITO 4: Hamburguesería premium en Málaga (Miraflores). Carne Vaca Gallega Dry Aged, cocción de 12 horas. Pedidos online y entrega rápida. Calidad de alto rendimiento en el barrio.">
+    <meta name="keywords" content="hamburguesería Málaga, hamburguesas premium, carne dry aged, DISTRITO 4, hamburguesas Miraflores, pedidos online Málaga, comida rápida calidad, hamburguesería Bailén-Miraflores">
+    <meta name="author" content="DISTRITO 4">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.distrito4burger.com/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://www.distrito4burger.com/">
+    <meta property="og:title" content="DISTRITO 4 - Hamburguesería Premium en Málaga">
+    <meta property="og:description" content="Hamburguesería premium en Málaga. Carne Vaca Gallega Dry Aged, cocción de 12 horas. Calidad de alto rendimiento en el barrio.">
+    <meta property="og:image" content="https://www.distrito4burger.com/imagenes/Sin título-1_Mesa de trabajo 1 1.png">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="DISTRITO 4">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.distrito4burger.com/">
+    <meta property="twitter:title" content="DISTRITO 4 - Hamburguesería Premium en Málaga">
+    <meta property="twitter:description" content="Hamburguesería premium en Málaga. Carne Vaca Gallega Dry Aged, cocción de 12 horas. Calidad de alto rendimiento en el barrio.">
+    <meta property="twitter:image" content="https://www.distrito4burger.com/imagenes/Sin título-1_Mesa de trabajo 1 1.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="imagenes/Sin título-1_Mesa de trabajo 1 1.png">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "DISTRITO 4",
+      "image": "https://www.distrito4burger.com/imagenes/Sin título-1_Mesa de trabajo 1 1.png",
+      "description": "Hamburguesería premium en Málaga. Carne Vaca Gallega Dry Aged, cocción de 12 horas. Calidad de alto rendimiento en el barrio.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "C. Barón de les, 14",
+        "addressLocality": "Bailén-Miraflores",
+        "postalCode": "29010",
+        "addressRegion": "Málaga",
+        "addressCountry": "ES"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "36.7200",
+        "longitude": "-4.4200"
+      },
+      "url": "https://www.distrito4burger.com/",
+      "telephone": "+34952123456",
+      "email": "distrito4@burguer.com",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "20:00",
+          "closes": "23:30"
+        }
+      ],
+      "servesCuisine": "Hamburguesas",
+      "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "150"
+      },
+      "sameAs": [
+        "https://www.instagram.com/d4.burger/"
+      ]
+    }
+    </script>
+    
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
         <nav class="header-nav">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menú móvil">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
             <div class="nav-left">
                 <a href="menu.html" class="nav-link">MENÚ</a>
                 <a href="about.html" class="nav-link">SOBRE NOSOTROS</a>
@@ -17,13 +95,20 @@
             </div>
             <div class="nav-center">
                 <a href="index.html" class="logo-link">
-                    <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="Logo" class="nav-logo">
+                    <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="DISTRITO 4 - Logo Hamburguesería Premium Málaga" class="nav-logo">
                 </a>
             </div>
             <div class="nav-right">
                 <button class="order-btn-header">PEDIR AHORA</button>
             </div>
         </nav>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="menu.html" class="nav-link">MENÚ</a>
+            <a href="about.html" class="nav-link">SOBRE NOSOTROS</a>
+            <a href="contact.html" class="nav-link">CONTACTO</a>
+            <button class="order-btn-header">PEDIR AHORA</button>
+        </div>
     </header>
 
     <!-- Hero Section -->
@@ -35,7 +120,7 @@
     <!-- Gallery Section -->
     <section class="gallery-section">
         <div class="gallery-container">
-            <h2 class="gallery-title">GALERÍA</h2>
+            <h1 class="gallery-title">GALERÍA</h1>
             <p class="gallery-subtitle">Conoce nuestra cocina y ambiente</p>
             <div class="gallery-collage" id="galleryCollage">
                 <div class="gallery-item" data-type="video" data-src="imagenes/WhatsApp Video 2025-11-22 at 09.40.23.mp4">
@@ -44,7 +129,7 @@
                     </video>
                 </div>
                 <div class="gallery-item" data-type="image" data-src="imagenes/WhatsApp Image 2025-11-22 at 09.39.18.jpeg">
-                    <img src="imagenes/WhatsApp Image 2025-11-22 at 09.39.18.jpeg" alt="Cocina">
+                    <img src="imagenes/WhatsApp Image 2025-11-22 at 09.39.18.jpeg" alt="Cocina DISTRITO 4 - Preparación de hamburguesas premium">
                 </div>
                 <div class="gallery-item large" data-type="video" data-src="imagenes/WhatsApp Video 2025-11-22 at 09.55.42.mp4">
                     <video autoplay muted loop playsinline>
@@ -52,10 +137,10 @@
                     </video>
                 </div>
                 <div class="gallery-item" data-type="image" data-src="imagenes/WhatsApp Image 2025-11-22 at 10.14.29.jpeg">
-                    <img src="imagenes/WhatsApp Image 2025-11-22 at 10.14.29.jpeg" alt="Cocina">
+                    <img src="imagenes/WhatsApp Image 2025-11-22 at 10.14.29.jpeg" alt="Ambiente cocina DISTRITO 4 Málaga">
                 </div>
                 <div class="gallery-item" data-type="image" data-src="imagenes/WhatsApp Image 2025-11-22 at 09.40.16.jpeg">
-                    <img src="imagenes/WhatsApp Image 2025-11-22 at 09.40.16.jpeg" alt="Cocina">
+                    <img src="imagenes/WhatsApp Image 2025-11-22 at 09.40.16.jpeg" alt="Hamburguesas artesanales DISTRITO 4">
                 </div>
             </div>
         </div>
@@ -88,7 +173,7 @@
                                     <span>de Todos</span>
                                 </div>
                                 <div class="product-image product-1">
-                                    <img src="imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png" alt="Veggie Burger" class="burger-image">
+                                    <img src="imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png" alt="La Veggie - Hamburguesa vegana con pulled pork vegano y queso gouda" class="burger-image">
                                 </div>
                             </div>
                             <a href="burger-veggie.html" class="more-info-btn">MÁS INFORMACIÓN</a>
@@ -105,7 +190,7 @@
                                     <span>de Siempre</span>
                                 </div>
                                 <div class="product-image product-1">
-                                    <img src="imagenes/La Básica 1.png" alt="La Básica" class="burger-image burger-2">
+                                    <img src="imagenes/La Básica 1.png" alt="La Básica - Hamburguesa clásica con carne jugosa y queso" class="burger-image burger-2">
                                 </div>
                             </div>
                             <a href="burger-basica.html" class="more-info-btn">MÁS INFORMACIÓN</a>
@@ -122,7 +207,7 @@
                                     <span>Única</span>
                                 </div>
                                 <div class="product-image product-1">
-                                    <img src="imagenes/La Kinki 1.png" alt="La Kinki" class="burger-image burger-3">
+                                    <img src="imagenes/La Kinki 1.png" alt="La Kinki - Hamburguesa especial con ingredientes únicos" class="burger-image burger-3">
                                 </div>
                             </div>
                             <a href="burger-kinki.html" class="more-info-btn">MÁS INFORMACIÓN</a>
@@ -139,7 +224,7 @@
                                     <span>Robusta</span>
                                 </div>
                                 <div class="product-image product-1">
-                                    <img src="imagenes/El Bloque 1.png" alt="El Bloque" class="burger-image burger-4">
+                                    <img src="imagenes/El Bloque 1.png" alt="El Bloque - Hamburguesa robusta y contundente" class="burger-image burger-4">
                                 </div>
                             </div>
                             <a href="burger-bloque.html" class="more-info-btn">MÁS INFORMACIÓN</a>
@@ -156,7 +241,7 @@
                                     <span>Intrépida</span>
                                 </div>
                                 <div class="product-image product-1">
-                                    <img src="imagenes/La Fugitiva.png" alt="La Fugitiva" class="burger-image burger-5">
+                                    <img src="imagenes/La Fugitiva.png" alt="La Fugitiva - Hamburguesa audaz con sabores únicos" class="burger-image burger-5">
                                 </div>
                             </div>
                             <a href="burger-fugitiva.html" class="more-info-btn">MÁS INFORMACIÓN</a>
@@ -173,7 +258,7 @@
                                     <span>Suprema</span>
                                 </div>
                                 <div class="product-image product-1">
-                                    <img src="imagenes/La Jefa 1.png" alt="La Jefa" class="burger-image burger-jefa">
+                                    <img src="imagenes/La Jefa 1.png" alt="LA JEFA - Hamburguesa suprema con los mejores ingredientes" class="burger-image burger-jefa">
                                 </div>
                             </div>
                             <a href="burger-jefa.html" class="more-info-btn">MÁS INFORMACIÓN</a>
@@ -265,7 +350,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <a href="index.html" class="logo-link">
-                        <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="Logo" class="footer-logo">
+                        <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="DISTRITO 4 - Logo Hamburguesería Premium Málaga" class="footer-logo">
                     </a>
                 </div>
                 

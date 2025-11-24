@@ -3,13 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menú - DISTRITO 4</title>
+    
+    <!-- Primary Meta Tags -->
+    <title>Menú Completo - DISTRITO 4 | Hamburguesas Premium en Málaga</title>
+    <meta name="title" content="Menú Completo - DISTRITO 4 | Hamburguesas Premium en Málaga">
+    <meta name="description" content="Descubre nuestro menú completo de hamburguesas premium: La Veggie, La Básica, La Kinki, El Bloque, La Fugitiva y LA JEFA. Acompañamientos: patatas y batatas fritas artesanales. Carne Vaca Gallega Dry Aged. Pedidos online.">
+    <meta name="keywords" content="menú hamburguesas Málaga, hamburguesas premium, menú DISTRITO 4, hamburguesas veganas, hamburguesas artesanales">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.distrito4burger.com/menu.html">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.distrito4burger.com/menu.html">
+    <meta property="og:title" content="Menú Completo - DISTRITO 4 | Hamburguesas Premium">
+    <meta property="og:description" content="Descubre nuestro menú completo de hamburguesas premium con carne Vaca Gallega Dry Aged.">
+    <meta property="og:image" content="https://www.distrito4burger.com/imagenes/Sin título-1_Mesa de trabajo 1 1.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.distrito4burger.com/menu.html">
+    <meta property="twitter:title" content="Menú Completo - DISTRITO 4">
+    <meta property="twitter:description" content="Descubre nuestro menú completo de hamburguesas premium.">
+    <meta property="twitter:image" content="https://www.distrito4burger.com/imagenes/Sin título-1_Mesa de trabajo 1 1.png">
+    
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
         <nav class="header-nav">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menú móvil">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
             <div class="nav-left">
                 <a href="menu.html" class="nav-link">MENÚ</a>
                 <a href="about.html" class="nav-link">SOBRE NOSOTROS</a>
@@ -17,26 +44,33 @@
             </div>
             <div class="nav-center">
                 <a href="index.html" class="logo-link">
-                    <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="Logo" class="nav-logo">
+                    <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="DISTRITO 4 - Logo Hamburguesería Premium Málaga" class="nav-logo">
                 </a>
             </div>
             <div class="nav-right">
                 <button class="order-btn-header">PEDIR AHORA</button>
             </div>
         </nav>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="menu.html" class="nav-link">MENÚ</a>
+            <a href="about.html" class="nav-link">SOBRE NOSOTROS</a>
+            <a href="contact.html" class="nav-link">CONTACTO</a>
+            <button class="order-btn-header">PEDIR AHORA</button>
+        </div>
     </header>
 
     <!-- Menu Page Section -->
     <section class="menu-page-section">
         <div class="menu-page-container">
             <h1 class="menu-page-title">NUESTRO MENÚ</h1>
-            <p class="menu-page-subtitle">Descubre todas nuestras hamburguesas</p>
+            <p class="menu-page-subtitle">Descubre todas nuestras hamburguesas y acompañamientos</p>
             
             <div class="menu-grid">
                 <a href="burger-veggie.html" class="menu-item">
                     <div class="menu-item-image">
                         <div class="menu-dashed-circle">
-                            <img src="imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png" alt="La Veggie" class="menu-burger-img">
+                            <img src="imagenes/Gemini_Generated_Image_6s0ww76s0ww76s0w-removebg-preview.png" alt="La Veggie - Hamburguesa vegana premium con pulled pork vegano y queso gouda" class="menu-burger-img">
                         </div>
                     </div>
                     <div class="menu-item-badge badge-green">
@@ -56,7 +90,7 @@
                 <a href="burger-basica.html" class="menu-item">
                     <div class="menu-item-image">
                         <div class="menu-dashed-circle">
-                            <img src="imagenes/La Básica 1.png" alt="La Básica" class="menu-burger-img burger-2">
+                            <img src="imagenes/La Básica 1.png" alt="La Básica - Hamburguesa clásica con carne jugosa y queso" class="menu-burger-img burger-2">
                         </div>
                     </div>
                     <div class="menu-item-badge badge-green">
@@ -76,7 +110,7 @@
                 <a href="burger-kinki.html" class="menu-item">
                     <div class="menu-item-image">
                         <div class="menu-dashed-circle">
-                            <img src="imagenes/La Kinki 1.png" alt="La Kinki" class="menu-burger-img burger-3">
+                            <img src="imagenes/La Kinki 1.png" alt="La Kinki - Hamburguesa especial con ingredientes únicos" class="menu-burger-img burger-3">
                         </div>
                     </div>
                     <div class="menu-item-badge badge-green">
@@ -96,7 +130,7 @@
                 <a href="burger-bloque.html" class="menu-item">
                     <div class="menu-item-image">
                         <div class="menu-dashed-circle">
-                            <img src="imagenes/El Bloque 1.png" alt="El Bloque" class="menu-burger-img burger-4">
+                            <img src="imagenes/El Bloque 1.png" alt="El Bloque - Hamburguesa robusta y contundente" class="menu-burger-img burger-4">
                         </div>
                     </div>
                     <div class="menu-item-badge badge-green">
@@ -116,7 +150,7 @@
                 <a href="burger-fugitiva.html" class="menu-item">
                     <div class="menu-item-image">
                         <div class="menu-dashed-circle">
-                            <img src="imagenes/La Fugitiva.png" alt="La Fugitiva" class="menu-burger-img burger-5">
+                            <img src="imagenes/La Fugitiva.png" alt="La Fugitiva - Hamburguesa audaz con sabores únicos" class="menu-burger-img burger-5">
                         </div>
                     </div>
                     <div class="menu-item-badge badge-green">
@@ -136,7 +170,7 @@
                 <a href="burger-jefa.html" class="menu-item">
                     <div class="menu-item-image">
                         <div class="menu-dashed-circle">
-                            <img src="imagenes/La Jefa 1.png" alt="LA JEFA" class="menu-burger-img burger-jefa">
+                            <img src="imagenes/La Jefa 1.png" alt="LA JEFA - Hamburguesa suprema con los mejores ingredientes" class="menu-burger-img burger-jefa">
                         </div>
                     </div>
                     <div class="menu-item-badge badge-green">
@@ -152,6 +186,34 @@
                         </svg>
                     </div>
                 </a>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="menu-dashed-circle">
+                            <img src="imagenes/WhatsApp Image 2025-11-24 at 18.52.47.jpeg" alt="Patatas fritas artesanales DISTRITO 4 - Crujientes y doradas" class="menu-burger-img">
+                        </div>
+                    </div>
+                    <div class="menu-item-badge badge-green">
+                        <span>El Clásico</span>
+                        <span>Acompañamiento</span>
+                    </div>
+                    <h3 class="menu-item-name">PATATAS FRITAS</h3>
+                    <p class="menu-item-description">Patatas fritas artesanales, crujientes y doradas. El acompañamiento perfecto para cualquier hamburguesa. Hechas con la mejor materia prima.</p>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <div class="menu-dashed-circle">
+                            <img src="imagenes/WhatsApp Image 2025-11-24 at 18.52.17.jpeg" alt="Batatas fritas DISTRITO 4 - Dulces y crujientes" class="menu-burger-img">
+                        </div>
+                    </div>
+                    <div class="menu-item-badge badge-green">
+                        <span>La Especial</span>
+                        <span>Dulce</span>
+                    </div>
+                    <h3 class="menu-item-name">BATATAS FRITAS</h3>
+                    <p class="menu-item-description">Batatas fritas crujientes con un toque dulce natural. Una alternativa deliciosa y única que complementa perfectamente nuestras hamburguesas premium.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -162,7 +224,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <a href="index.html" class="logo-link">
-                        <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="Logo" class="footer-logo">
+                        <img src="imagenes/Sin título-1_Mesa de trabajo 1 1.png" alt="DISTRITO 4 - Logo Hamburguesería Premium Málaga" class="footer-logo">
                     </a>
                 </div>
                 
